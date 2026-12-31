@@ -2,10 +2,10 @@
 
 return [
     'socials' => [
-        ['name' => 'GitHub',   'icon' => 'github',   'url' => 'https://github.com/'],
-        ['name' => 'LinkedIn', 'icon' => 'linkedin', 'url' => 'https://linkedin.com/'],
-        ['name' => 'X',        'icon' => 'x',        'url' => 'https://x.com/'],
-        ['name' => 'YouTube',  'icon' => 'youtube',  'url' => 'https://youtube.com/'],
+        ['name' => 'GitHub',   'icon' => 'github',   'url' => 'https://github.com/Adams899591'],
+        ['name' => 'LinkedIn', 'icon' => 'linkedin', 'url' => 'https://www.linkedin.com/in/usman-adams-🇳🇬-7a5900352'],
+        ['name' => 'X',        'icon' => 'x',        'url' => null],
+        ['name' => 'YouTube',  'icon' => 'youtube',  'url' => null],
     ],
 
         // Path inside public/ (same file the header's "Download CV" uses)
@@ -18,8 +18,8 @@ return [
         'phone_link' => '+2349018827571',      // no spaces, with country code
         'whatsapp' => '2349018827571',         // digits only, with country code, no +
         'location' => 'Abuja, Nigeria',
-        'github' => 'https://github.com/usmanadams',
-        'github_label' => 'github.com/usmanadams',
+        'github' => 'https://github.com/Adams899591',
+        'github_label' => 'github.com/Adams899591',
     ],
 ];
 
