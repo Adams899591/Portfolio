@@ -27,6 +27,11 @@ class Skills extends Component
                 ['name' => 'PostgreSQL', 'desc' => 'Advanced Database', 'icon' => 'postgre-sql.png'],
                 ['name' => 'TypeScript', 'desc' => 'Typed JavaScript', 'icon' => 'typescript.png'],
                 ['name' => 'PHP', 'desc' => 'Server-Side Scripting', 'icon' => 'php.png'],
+                ['name' => 'Express.js', 'desc' => 'Backend Web Framework', 'icon' => 'express.png'],
+                ['name' => 'Firebase', 'desc' => 'Backend & Auth Platform', 'icon' => 'firebase.png'],
+                ['name' => 'GitHub', 'desc' => 'Version Control & Hosting', 'icon' => 'github.png'],
+                ['name' => 'Livewire', 'desc' => 'Full-Stack Laravel UI', 'icon' => 'livewire.png'],
+
             ]
         ]);
     }
